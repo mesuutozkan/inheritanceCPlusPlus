@@ -36,4 +36,19 @@ int main()
 
 	dog1.bark();					//use unique method with a PROTECTED upper class member
 
+	dog dog2("Omtas");				//define second dog object
+
+	//cout << "dog count : " << dog::dogCount << "\n" << endl;	//check dog object count (use this for public member dogCount)
+	cout << "dog count : " << dog::getDogCount() << "\n" << endl;	//check dog object count with getter method
+
+	dog* dogPtr = new dog("L-Umtas");							//define new dynamic dog object 
+
+	//cout << "dog count : " << dog::dogCount << "\n" << endl;	//check dog object count (use this for public member dogCount)
+	cout << "dog count : " << dog::getDogCount() << "\n" << endl;	//check dog object count with getter method
+
+	delete dogPtr;												//call destructor
+
+	//cout << "dog count : " << dog::dogCount << "\n" << endl;	//check dog object count (use this for public member dogCount)
+	cout << "dog count : " << dog::getDogCount() << "\n" << endl;	//check dog object count with getter method
+
 }

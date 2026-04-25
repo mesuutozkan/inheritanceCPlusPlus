@@ -9,6 +9,16 @@ public:
 
 	dog(string nm);							//define constructor for unique construction
 
-	void bark();						//define unique method for dog class
+	~dog();									//define destructor
+
+	void bark();							//define unique method for dog class
+
+	static int getDogCount()				//define static method, access protected/private member with getter
+	{										//define static method which includes static member, in here 
+		return dogCount;
+	};
+
+protected:
+	static int dogCount;					//define a space which stores dog object count
 
 };
