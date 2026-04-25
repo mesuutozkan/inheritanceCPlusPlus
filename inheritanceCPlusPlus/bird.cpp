@@ -2,7 +2,7 @@
 
 bird::bird(string nm) : animal(nm)			//defining bird constructor that uses animal constructor
 {
-											//if additional things needed for cat constructor, define here
+											//if additional things needed for bird constructor, define here
 }
 
 void bird::fly()											//define unique method for bird class

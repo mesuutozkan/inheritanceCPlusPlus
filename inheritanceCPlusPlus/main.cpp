@@ -4,6 +4,8 @@
 
 #include "bird.h"
 
+#include "dog.h"
+
 int main()
 {
 	animal an1("Umtas");			//construct an animal to test upper class
@@ -27,5 +29,11 @@ int main()
 	bird1.sleep();
 
 	bird1.fly();					//use unique method of bird class 
+
+	dog dog1("Umtas");				//define a dog object, which is inherited from animal class constructor 
+	dog1.eat();						//use methods of animal class
+	dog1.sleep();
+
+	dog1.bark();					//use unique method with a PROTECTED upper class member
 
 }

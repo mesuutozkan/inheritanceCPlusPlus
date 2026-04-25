@@ -9,6 +9,6 @@ public:
 	
 	bird(string nm);							//define constructor for unique construction
 
-	void fly();									//define unique method for cat class
+	void fly();									//define unique method for bird class
 
 };

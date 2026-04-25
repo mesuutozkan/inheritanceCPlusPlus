@@ -126,11 +126,13 @@
     <ClInclude Include="animal.h" />
     <ClInclude Include="bird.h" />
     <ClInclude Include="cat.h" />
+    <ClInclude Include="dog.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="animal.cpp" />
     <ClCompile Include="bird.cpp" />
     <ClCompile Include="cat.cpp" />
+    <ClCompile Include="dog.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

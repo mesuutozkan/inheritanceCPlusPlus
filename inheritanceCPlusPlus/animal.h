@@ -17,7 +17,12 @@ public:
 	void setName(string nm);		//define setter
 	string getName();				//define getter
 
-private:
+	/*
+	use protected keyword to access members from sub classes, this ensures that related members only accesible for that class
+	and subclasses; not for main.cpp or somewhere else.
+	*/
+
+protected:
 
 	string name;					//define private member
 
