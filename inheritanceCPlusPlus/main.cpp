@@ -2,6 +2,8 @@
 
 #include "cat.h"
 
+#include "bird.h"
+
 int main()
 {
 	animal an1("Umtas");			//construct an animal to test upper class
@@ -19,4 +21,11 @@ int main()
 	cat1.sleep();					
 
 	cat1.catchMouse();				//use unique method of cat class 
+
+	bird bird1("Pasa");				//define a bird object, which is inherited from animal class constructor
+	bird1.eat();					//use methods of animal class
+	bird1.sleep();
+
+	bird1.fly();					//use unique method of bird class 
+
 }
