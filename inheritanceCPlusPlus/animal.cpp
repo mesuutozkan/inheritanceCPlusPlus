@@ -7,12 +7,12 @@ animal::animal(string nm)
 
 void animal::eat()
 {
-	cout << animal::name << " eats" << endl;
+	cout << animal::name << " eats\n" << endl;
 }
 
 void animal::sleep()
 {
-	cout << animal::name << " sleeps" << endl;
+	cout << animal::name << " sleeps\n" << endl;
 }
 
 void animal::setName(string nm)						//ensure encapsulation
